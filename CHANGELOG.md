@@ -1,0 +1,30 @@
+# Changelog
+
+## [2.9.0 · Build 28](https://github.com/eep0x10/iDigiPet/releases/tag/v2.9.0)
+
+**[iPhone · iOS 17+ · idigipet.ipa](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa)** · [English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md)
+
+### English
+
+- Turn **AUTO** on during a duel. Any command hands control back to you, with the same rewards.
+- Open My Profile to rename your partner, inspect technique costs and cooldowns, or change settings.
+- See how another rewarded practice session would affect the next evolution. Recovery of incomplete saves now includes the current species in the collection.
+- Rhythm training counts one attempt per beat. Defense requires repositioning, and attack drills ignore taps while targets change.
+
+### Português do Brasil
+
+- Ative **AUTO** durante o duelo. Qualquer comando devolve o controle a você, sem mudar as recompensas.
+- Em Meu perfil, edite o apelido, consulte custos e intervalos das técnicas ou altere os ajustes.
+- Veja se mais um treino premiado mudaria a próxima evolução. Ao recuperar uma partida incompleta, a coleção passa a incluir a espécie atual.
+- O treino de ritmo conta uma tentativa por pulso. A defesa exige reposicionamento e o ataque ignora toques durante a troca de alvo.
+
+### Español
+
+- Activa **AUTO** durante el duelo. Cualquier orden te devuelve el control, con las mismas recompensas.
+- En Mi perfil puedes cambiar el apodo, consultar costes y tiempos de espera de las técnicas y modificar los ajustes.
+- Comprueba si otro entrenamiento con recompensa cambiaría la próxima evolución. Al recuperar una partida incompleta, la colección incluye la especie actual.
+- El entrenamiento de ritmo cuenta un intento por pulso. La defensa requiere cambiar de posición y el ataque ignora los toques durante el cambio de objetivo.
+
+**SHA-256 · idigipet.ipa**
+
+`8047e17f1da00c3d27bc81022b5d7f38042f3611e711f084b93706bf045f9dba`
