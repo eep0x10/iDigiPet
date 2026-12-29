@@ -16,6 +16,12 @@ Cuida de tu compañero desde el huevo, entrena y descubre sus rutas de evolució
 
 [Releases](https://github.com/eep0x10/iDigiPet/releases/latest) · [SHA-256](https://github.com/eep0x10/iDigiPet/releases/latest/download/SHA256SUMS.txt)
 
+## Ver el tráiler · 1:21
+
+[Español](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-es.mp4) · [English](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-en.mp4) · [Português (BR)](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-pt-br.mp4)
+
+El avance incluye escenas del modo multijugador y de la versión para Android. La descarga estable de arriba es solo para iPhone.
+
 </div>
 
 ## Instalación

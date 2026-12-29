@@ -16,6 +16,12 @@ Raise a companion from an egg, train it and explore evolution paths in a pocket-
 
 [Releases](https://github.com/eep0x10/iDigiPet/releases/latest) · [SHA-256](https://github.com/eep0x10/iDigiPet/releases/latest/download/SHA256SUMS.txt)
 
+## Watch the trailer · 1:21
+
+[English](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-en.mp4) · [Español](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-es.mp4) · [Português (BR)](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-pt-br.mp4)
+
+This preview includes multiplayer and Android footage. The stable download above is for iPhone only.
+
 </div>
 
 ## Installation
