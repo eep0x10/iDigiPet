@@ -10,7 +10,7 @@
 
 [![iDigiPet 2.9.0](https://img.shields.io/badge/iDigiPet-2.9.0-156899)](https://github.com/eep0x10/iDigiPet/releases/tag/v2.9.0) ![iOS 17+](https://img.shields.io/badge/iOS-17%2B-166451) ![Digidex 216](https://img.shields.io/badge/Digidex-216-e4a93d)
 
-**[▶ Ver el tráiler del juego · 1:21](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-es.mp4)**　·　[English](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-en.mp4) · [Português (BR)](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-pt-br.mp4)
+**[▶ Ver el tráiler del juego · 1:21](https://raw.githubusercontent.com/eep0x10/iDigiPet/main/trailers/iDigiPet-Trailer-81s-es.mp4)**　·　[English](https://raw.githubusercontent.com/eep0x10/iDigiPet/main/trailers/iDigiPet-Trailer-81s-en.mp4) · [Português (BR)](https://raw.githubusercontent.com/eep0x10/iDigiPet/main/trailers/iDigiPet-Trailer-81s-pt-br.mp4)
 
 **[↓ Descargar para iPhone · IPA](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa)** · [iPhone](#install) · [Renovación semanal](#renew) · [Android](#android) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/eep0x10/iDigiPet/releases)
 
