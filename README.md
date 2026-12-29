@@ -12,7 +12,7 @@
 
 **[▶ Watch the game trailer · 1:21](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-en.mp4)**　·　[Español](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-es.mp4) · [Português (BR)](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-pt-br.mp4)
 
-**[↓ Download for iPhone · IPA](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa)** · [Installation](#install) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/eep0x10/iDigiPet/releases)
+**[↓ Download for iPhone · IPA](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa)** · [iPhone](#install) · [Weekly renewal](#renew) · [Android](#android) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/eep0x10/iDigiPet/releases)
 
 </div>
 
@@ -94,15 +94,53 @@ Choose from three widget sizes. Care icons appear when your partner needs attent
 
 <a id="install"></a>
 
-## Install on iPhone
+## How to install on iPhone
 
-**iOS 17+ · Computer and USB cable for initial pairing**
+**You need an iPhone running iOS 17 or later, a Windows PC or Mac, a USB data cable and your Apple Account.** Check **Settings → General → About → iOS Version**. The computer only needs to be on during installation and manual renewal.
 
-1. Download the [IPA](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa) on your computer. Connect and unlock the iPhone, then trust the computer.
-2. Sign with your Apple account in [Sideloadly](https://sideloadly.io/). Keep extensions enabled and click **Start**.
-3. Trust your developer profile and enable Developer Mode if prompted. Open the game before adding the widget.
+### First installation
 
-Free signing lasts seven days. Renew over the installed game using the same account and app identifier. Back up first. Avoid downgrading a newer beta.
+1. **On your computer**, [download idigipet.ipa](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa). This is the iPhone game with the widget included. Keep it in **Downloads**. Do not open or unzip it.
+2. Install [Sideloadly](https://sideloadly.io/), the program that puts the game on your iPhone. On Windows, follow the instructions on that page for the downloadable versions of **iTunes** and **iCloud**. The Microsoft Store versions are incompatible with this setup.
+3. Plug in your iPhone and unlock it. If asked **Trust This Computer?**, tap **Trust** and enter your passcode on the phone.
+4. Open Sideloadly and select your phone under **iDevice**. If it is missing, check whether iTunes on Windows or Finder on Mac sees it and try another data cable.
+5. Drag **idigipet.ipa** from Downloads onto the **IPA** icon on the left. Enter your Apple Account email under **Apple ID**. Leave the app identifier unchanged and keep app extensions enabled for the widget.
+6. Click **Start**. Sign in and complete two-factor authentication if prompted. Never send anyone your password or verification code. Wait for **Done** before unplugging.
+7. On your iPhone, find and open **iDigiPet**. Once you see the eggs, you are ready to play. If a warning appears, follow the matching row and open the game again.
+
+| Message | What to do |
+|---|---|
+| Untrusted Developer | Open **Settings → General → VPN & Device Management**. Under **Developer App**, select only your own Apple Account and tap **Trust**. |
+| Developer Mode Required | Go to **Settings → Privacy & Security → Developer Mode**. Read [Apple’s warning](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device/) about reduced protection. If you agree, turn it on, restart, unlock your phone and confirm **Turn On**. |
+
+**Want the widget?** Open the game once. Touch and hold an empty spot on the Home Screen, tap **Edit → Add Widget** or **+**, search for **iDigiPet**, choose a size and tap **Add Widget**.
+
+<a id="renew"></a>
+
+### How to renew every week
+
+With a free Apple Account, [signing lasts seven days](https://developer.apple.com/support/compare-memberships/). Set a reminder for day six. **If the game has stopped opening, keep it installed.** The same steps work after expiration.
+
+1. Plug the unlocked phone into your computer and open Sideloadly.
+2. Select the same phone and drag in the **same idigipet.ipa** you saved. If you lost it, download the same version again.
+3. Use the **same Apple Account** and leave the app identifier unchanged. Click **Start** to install over the existing game.
+4. Wait for **Done**, open the game and check your partner. If you see a second icon or a new egg selection instead of your save, check the account and identifier before deleting anything.
+
+Renewing keeps your current version. To update, use the newer IPA instead. Back up first and avoid downgrading from a newer beta. [Wi-Fi renewal](docs/INSTALACAO.md) is optional. The detailed guide is in Brazilian Portuguese.
+
+<a id="android"></a>
+
+## How to install on Android
+
+> **There is no stable APK yet.** Version 2.9.0 is for iPhone only. Once an **.apk** file appears in the official release, follow these steps on your phone. No computer is needed.
+
+1. Open [Releases](https://github.com/eep0x10/iDigiPet/releases) in your phone browser. Under the stable version, tap **Assets** and download the file ending in **.apk**. Skip the IPA and **Source code** archives.
+2. Tap the completed download notification. If it is gone, open **Files** or **My Files → Downloads** and tap the APK.
+3. If asked, tap **Settings** and turn on **Allow from this source** only for the browser or file manager that opened the APK. Go back.
+4. Tap **Install**, then **Open**. If Play Protect blocks the file, stop and check its origin. Keep protection enabled.
+5. In **Settings**, search for **Install unknown apps**, select the app you used and turn off **Allow from this source**. Names vary by phone. [Google Help](https://support.google.com/pixelphone/answer/7391672?hl=en)
+
+Android needs no weekly renewal. For future versions, download the new official APK and tap **Update** without uninstalling the game.
 
 [Illustrated setup (PT-BR)](docs/INSTALACAO.md) · [Player guide (PT-BR)](docs/JOGO.md)
 

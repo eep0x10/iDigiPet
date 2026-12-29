@@ -12,7 +12,7 @@
 
 **[▶ Assistir ao trailer do jogo · 1:21](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-pt-br.mp4)**　·　[English](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-en.mp4) · [Español](https://raw.githubusercontent.com/eep0x10/iDigiPet/trailers/iDigiPet-Trailer-81s-es.mp4)
 
-**[↓ Baixar para iPhone · IPA](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa)** · [Instalação](#install) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/eep0x10/iDigiPet/releases)
+**[↓ Baixar para iPhone · IPA](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa)** · [iPhone](#install) · [Renovação semanal](#renew) · [Android](#android) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/eep0x10/iDigiPet/releases)
 
 </div>
 
@@ -94,15 +94,53 @@ Escolha entre três tamanhos de widget. Os ícones aparecem quando o parceiro pr
 
 <a id="install"></a>
 
-## Instale no iPhone
+## Como instalar no iPhone
 
-**iOS 17+ · Computador e cabo USB para o primeiro pareamento**
+**Separe um iPhone com iOS 17 ou mais recente, um computador Windows ou Mac, um cabo USB que transfira dados e sua Conta Apple.** Você pode consultar a versão em **Ajustes → Geral → Sobre → Versão do iOS**. O computador só precisa ficar ligado durante a instalação e a renovação manual.
 
-1. Baixe o [IPA](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa) no computador. Conecte e desbloqueie o iPhone e confirme que confia no computador.
-2. Assine com sua conta Apple no [Sideloadly](https://sideloadly.io/). Mantenha as extensões e clique em **Start**.
-3. Se solicitado, confie no perfil e ative o Modo de Desenvolvedor. Abra o jogo antes de adicionar o widget.
+### Primeira instalação
 
-A assinatura gratuita dura sete dias. Para renovar, use a mesma conta e o mesmo identificador, sem apagar o jogo. Faça backup antes e evite instalar a versão estável sobre uma beta mais nova.
+1. **No computador**, [baixe idigipet.ipa](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa). É o arquivo do jogo para iPhone, já com o widget. Guarde-o na pasta **Downloads**. Não precisa abri-lo nem extrair nada.
+2. Baixe e instale o [Sideloadly](https://sideloadly.io/), programa que coloca o jogo no iPhone. No Windows, siga as instruções da página para instalar também **iTunes** e **iCloud** pelas versões para download indicadas ali. As versões da Microsoft Store não servem para esse passo.
+3. Conecte o iPhone pelo cabo e desbloqueie a tela. Se aparecer **Confiar Neste Computador?**, toque em **Confiar** e digite o código de desbloqueio no iPhone.
+4. Abra o Sideloadly. Em **iDevice**, escolha seu iPhone. Se ele não aparecer, confira se o iTunes no Windows ou o Finder no Mac reconhece o aparelho e tente outro cabo de dados.
+5. Arraste **idigipet.ipa** da pasta Downloads para o ícone **IPA** à esquerda. Em **Apple ID**, digite o e-mail da sua Conta Apple. Mantenha o identificador do app como está e não marque a opção de remover extensões, para manter o widget.
+6. Clique em **Start**. Se solicitado, confirme sua conta e a autenticação em dois fatores. Nunca envie senha ou código de verificação a outra pessoa. Espere aparecer **Done** antes de desconectar o cabo.
+7. No iPhone, procure **iDigiPet** e abra o jogo. Se aparecer a tela de escolha do ovo, deu certo! Se aparecer um aviso, siga a linha correspondente abaixo e tente abrir de novo.
+
+| O que apareceu | Como resolver |
+|---|---|
+| Desenvolvedor não confiável | Abra **Ajustes → Geral → VPN e Gerenciamento de Dispositivo**. Em **App de Desenvolvedor**, escolha somente a sua própria Conta Apple e toque em **Confiar**. |
+| Modo Desenvolvedor exigido | Abra **Ajustes → Privacidade e Segurança → Modo de Desenvolvedor**. Leia o [aviso da Apple](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device/) sobre a redução de proteções. Se concordar, ative, reinicie o iPhone, desbloqueie e confirme **Ativar**. |
+
+**Quer o widget?** Abra o jogo uma vez. Na Tela de Início, segure um espaço vazio, toque em **Editar → Adicionar Widget** ou em **+**, procure **iDigiPet**, escolha o tamanho e toque em **Adicionar Widget**.
+
+<a id="renew"></a>
+
+### Como renovar toda semana
+
+Com uma Conta Apple gratuita, a [assinatura vale sete dias](https://developer.apple.com/support/compare-memberships/). Coloque um lembrete para o sexto dia. **Se o jogo já não abre, não apague o aplicativo.** A renovação é a mesma.
+
+1. Conecte o iPhone desbloqueado ao computador pelo cabo e abra o Sideloadly.
+2. Escolha o mesmo iPhone e arraste o **mesmo idigipet.ipa** que guardou. Se perdeu o arquivo, baixe novamente a mesma versão.
+3. Use a **mesma Conta Apple** e mantenha o mesmo identificador do aplicativo. Clique em **Start** para instalar por cima do jogo existente.
+4. Espere **Done**, abra o jogo e confira seu parceiro. Se aparecer um segundo ícone ou o jogo pedir um ovo novo, pare e confira a conta e o identificador antes de apagar qualquer coisa.
+
+Renovar mantém a versão atual. Para atualizar, use o IPA mais novo no lugar do antigo. Faça backup antes e evite instalar uma versão anterior sobre uma beta mais recente. A [renovação por Wi-Fi](docs/INSTALACAO.md) é opcional.
+
+<a id="android"></a>
+
+## Como instalar no Android
+
+> **O APK estável ainda não foi publicado.** A versão 2.9.0 é exclusiva para iPhone. Quando houver um arquivo terminado em **.apk** na página oficial, siga estes passos no próprio celular, sem computador.
+
+1. Abra [Releases](https://github.com/eep0x10/iDigiPet/releases) no navegador do celular. Na versão estável, toque em **Assets** para ver os arquivos e baixe o que termina em **.apk**. Ignore o IPA e os arquivos **Source code**.
+2. Toque na notificação de download concluído. Se ela sumiu, abra **Arquivos** ou **Meus Arquivos → Downloads** e toque no APK.
+3. Se o Android pedir autorização, toque em **Configurações** e ative **Permitir desta fonte** apenas para o navegador ou gerenciador de arquivos que abriu o APK. Volte à tela anterior.
+4. Toque em **Instalar** e depois em **Abrir**. Se o Play Protect bloquear o arquivo, interrompa a instalação e confira a origem. Não desative a proteção.
+5. Em **Configurações**, pesquise **Instalar apps desconhecidos**, selecione o app que usou e desligue **Permitir desta fonte**. Os nomes variam conforme a marca. [Ajuda do Google](https://support.google.com/pixelphone/answer/7391672?hl=pt-BR)
+
+Não há renovação semanal no Android. Quando sair uma nova versão, baixe o novo APK oficial e toque em **Atualizar** sem desinstalar o jogo.
 
 [Tutorial ilustrado, Wi-Fi e renovação](docs/INSTALACAO.md) · [Guia completo do jogo](docs/JOGO.md)
 
