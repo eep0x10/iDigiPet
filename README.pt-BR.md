@@ -8,17 +8,17 @@
 
 **Do primeiro toque no ovo à última digievolução.**
 
-[![iDigiPet 2.9.0](https://img.shields.io/badge/iDigiPet-2.9.0-156899)](https://github.com/eep0x10/iDigiPet/releases/tag/v2.9.0) ![iOS 17+](https://img.shields.io/badge/iOS-17%2B-166451) ![Digidex 216](https://img.shields.io/badge/Digidex-216-e4a93d)
+[![iDigiPet 3.0.0](https://img.shields.io/badge/iDigiPet-3.0.0-156899)](https://github.com/eep0x10/iDigiPet/releases/tag/v3.0.0) ![iOS 17+](https://img.shields.io/badge/iOS-17%2B-166451) ![Digidex 218](https://img.shields.io/badge/Digidex-218-e4a93d)
 
 **[▶ Assistir ao trailer do jogo · 1:21](https://raw.githubusercontent.com/eep0x10/iDigiPet/main/trailers/iDigiPet-Trailer-81s-pt-br.mp4)**　·　[English](https://raw.githubusercontent.com/eep0x10/iDigiPet/main/trailers/iDigiPet-Trailer-81s-en.mp4) · [Español](https://raw.githubusercontent.com/eep0x10/iDigiPet/main/trailers/iDigiPet-Trailer-81s-es.mp4)
 
-**[↓ Baixar para iPhone · IPA](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa)** · [iPhone](#install) · [Renovação semanal](#renew) · [Android](#android) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/eep0x10/iDigiPet/releases)
+**[↓ Baixar para iPhone · IPA](https://github.com/eep0x10/iDigiPet/releases/download/v3.0.0/idigipet.ipa)** · **[↓ Android · APK](https://github.com/eep0x10/iDigiPet/releases/download/v3.0.0/idigipet.apk)** · [iPhone](#install) · [Renovação semanal](#renew) · [Android](#android) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/eep0x10/iDigiPet/releases)
 
 </div>
 
 No iDigiPet, você cria um Digimon em um mundo de pixel art que funciona offline. Ele sente fome, se cansa depois do treino e adormece com o céu escuro. O jeito como vocês passam o dia influencia a próxima evolução.
 
-> **No trailer** · As cenas de Android e multiplayer mostram recursos em desenvolvimento. A versão pública é para iPhone, com um parceiro por vez e progresso salvo no aparelho.
+> A build 44 traz suporte ao Android 8 ou superior, 218 espécies, raids e widgets do parceiro. Ainda falta validar o multiplayer entre aparelhos físicos e os widgets em uso prolongado.
 
 <a id="egg"></a>
 
@@ -73,7 +73,7 @@ Entre em um duelo livre ou suba **três torres**, com um chefe a cada cinco anda
 
 ## Uma coleção que atravessa gerações
 
-A Digidex tem **216 espécies**. Enfrentar um rival revela as cores dele. Criar essa forma pela primeira vez rende maestria para distribuir entre oito atributos. Voltar ao ovo substitui o parceiro atual. A coleção, a maestria, as medalhas e o avanço nas torres ficam com você.
+A Digidex tem **218 espécies**. Enfrentar um rival revela as cores dele. Criar essa forma pela primeira vez rende maestria para distribuir entre oito atributos. Voltar ao ovo substitui o parceiro atual. A coleção, a maestria, as medalhas e o avanço nas torres ficam com você.
 
 <p align="center">
 <img src="docs/assets/profile.png" width="30%" alt="Perfil">
@@ -100,7 +100,7 @@ Escolha entre três tamanhos de widget. Os ícones aparecem quando o parceiro pr
 
 ### Primeira instalação
 
-1. **No computador**, [baixe idigipet.ipa](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa). É o arquivo do jogo para iPhone, já com o widget. Guarde-o na pasta **Downloads**. Não precisa abri-lo nem extrair nada.
+1. **No computador**, [baixe idigipet.ipa](https://github.com/eep0x10/iDigiPet/releases/download/v3.0.0/idigipet.ipa). É o arquivo do jogo para iPhone, já com o widget. Guarde-o na pasta **Downloads**. Não precisa abri-lo nem extrair nada.
 2. Baixe e instale o [Sideloadly](https://sideloadly.io/), programa que coloca o jogo no iPhone. No Windows, siga as instruções da página para instalar também **iTunes** e **iCloud** pelas versões para download indicadas ali. As versões da Microsoft Store não servem para esse passo.
 3. Conecte o iPhone pelo cabo e desbloqueie a tela. Se aparecer **Confiar Neste Computador?**, toque em **Confiar** e digite o código de desbloqueio no iPhone.
 4. Abra o Sideloadly. Em **iDevice**, escolha seu iPhone. Se ele não aparecer, confira se o iTunes no Windows ou o Finder no Mac reconhece o aparelho e tente outro cabo de dados.
@@ -132,7 +132,7 @@ Renovar mantém a versão atual. Para atualizar, use o IPA mais novo no lugar do
 
 ## Como instalar no Android
 
-> **O APK estável ainda não foi publicado.** A versão 2.9.0 é exclusiva para iPhone. Quando houver um arquivo terminado em **.apk** na página oficial, siga estes passos no próprio celular, sem computador.
+**[↓ Android 8+ · idigipet.apk](https://github.com/eep0x10/iDigiPet/releases/download/v3.0.0/idigipet.apk)**
 
 1. Abra [Releases](https://github.com/eep0x10/iDigiPet/releases) no navegador do celular. Na versão estável, toque em **Assets** para ver os arquivos e baixe o que termina em **.apk**. Ignore o IPA e os arquivos **Source code**.
 2. Toque na notificação de download concluído. Se ela sumiu, abra **Arquivos** ou **Meus Arquivos → Downloads** e toque no APK.

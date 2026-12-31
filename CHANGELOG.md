@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.0.0 · Build 44](https://github.com/eep0x10/iDigiPet/releases/tag/v3.0.0)
+
+[Android 8+ · APK](https://github.com/eep0x10/iDigiPet/releases/download/v3.0.0/idigipet.apk) · [iOS 17+ · IPA](https://github.com/eep0x10/iDigiPet/releases/download/v3.0.0/idigipet.ipa)
+
+Build 44 adds Android 8+, 218 species, raids and companion widgets. Cross-platform play on physical devices and long-term widget behavior still need verification.
+
+A build 44 traz suporte ao Android 8 ou superior, 218 espécies, raids e widgets do parceiro. Ainda falta validar o multiplayer entre aparelhos físicos e os widgets em uso prolongado.
+
+La versión 44 incluye soporte para Android 8 o superior, 218 especies, incursiones y widgets del compañero. Falta comprobar el multijugador entre dispositivos físicos y los widgets en uso prolongado.
+
 ## [2.9.0 · Build 28](https://github.com/eep0x10/iDigiPet/releases/tag/v2.9.0)
 
 **[iPhone · iOS 17+ · idigipet.ipa](https://github.com/eep0x10/iDigiPet/releases/download/v2.9.0/idigipet.ipa)** · [English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md)
