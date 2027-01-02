@@ -20,6 +20,41 @@ No iDigiPet, você cria um Digimon em um mundo de pixel art que funciona offline
 
 > A build 44 traz suporte ao Android 8 ou superior, 218 espécies, raids e widgets do parceiro. Ainda falta validar o multiplayer entre aparelhos físicos e os widgets em uso prolongado.
 
+<!-- recent-updates:start -->
+## Últimas três atualizações
+
+Prévia do desenvolvimento. Estas novidades ainda estão em teste. Os [downloads estáveis](https://github.com/eep0x10/iDigiPet/releases/latest) continuam na versão 3.0.0.
+
+### 3.1.0 · Build 48 · Da plantação ao prato
+
+- No Armazém, separe uma carne da plantação para dar até 4 pontos de alegria na próxima refeição. Dá para devolvê-la ao estoque. Cancelar o gesto ou estar com a barriga cheia preserva a porção. A comida comum continua grátis.
+- A Fazenda mantém os moradores nos respectivos postos e cercados quando chega um resultado atrasado de batalha. O mapa também rejeita posições fora do terreno.
+- Os moradores se afastam para facilitar a seleção. O custo das melhorias aparece acima dos botões. O atalho do inventário ganhou uma área de toque maior. No iOS, a legenda da arena fica visível durante o zoom.
+- O painel da plantação se ajusta à tela no iPhone para dar espaço aos botões. No Windows, rolar textos longos ficou mais rápido.
+- No Windows, o widget lembra a posição com os cuidados expandidos. Os botões direito e do meio deixam de ativar opções. O leitor de tela e o teclado dão acesso às ações do habitat. A música respeita o volume e o botão de desligar mesmo enquanto carrega.
+- Em Meu perfil → Ajustes → Novidades, veja as três atualizações mais recentes sem internet. O histórico segue o idioma do jogo.
+
+<details>
+<summary>3.1.0 · Build 47 · Safari, Vila e edição para Windows</summary>
+
+- Explore 12 regiões com 89 formas diferentes. Desenhe um laço ou escolha pelo nome. Alterne entre puxar e soltar a corda e confirme a captura para enviar o novo morador à Fazenda.
+- Escolha um parceiro ativo. As reservas ocupam RAM conforme a forma. Expanda a capacidade com torres, níveis e Bits. Até cinco moradores livres ajudam nas raids solo.
+- Venda a produção e atenda pedidos da Vila para melhorar a corda, ampliar a RAM e ganhar quatro ovos. Se faltar espaço, o ovo pronto espera por você.
+- A edição para Windows compartilha as regras do Android e inclui save local próprio, widget de canto e controles na bandeja do sistema.
+
+</details>
+
+<details>
+<summary>3.1.0 · Build 46 · A Fazenda do Digimundo</summary>
+
+- Crie cercados, deixe os moradores soltos ou distribua tarefas em cinco postos. Parceiros de água regam a Plantação de Carne e parceiros de fogo trabalham mais rápido na Forja de Chips.
+- Produza carne, minério, células, chips e cristais mesmo com o jogo fechado. Comece sozinho com o turno do Tamer, melhore os postos e faça entregas à Vila.
+- A energia parou de cair só por ficar acordado. Brincadeiras, treinos e batalhas ainda consomem energia e dormir ajuda a recuperá-la.
+
+</details>
+
+<!-- recent-updates:end -->
+
 <a id="egg"></a>
 
 ## O primeiro minuto

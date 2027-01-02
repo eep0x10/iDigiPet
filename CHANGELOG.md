@@ -1,5 +1,15 @@
 # Changelog
 
+<!-- recent-updates:start -->
+## 3.1.0 · Development preview · Prévia · Avance
+
+**48 · 47 · 46**
+
+- [English](README.md#last-three-updates) · From the field to the table · Safari, Village and Windows edition · The Digital World Farm
+- [Português](README.pt-BR.md#últimas-três-atualizações) · Da plantação ao prato · Safari, Vila e edição para Windows · A Fazenda do Digimundo
+- [Español](README.es.md#últimas-tres-actualizaciones) · Del cultivo al plato · Safari, Aldea y edición para Windows · La Granja del Mundo Digital
+<!-- recent-updates:end -->
+
 ## [3.0.0 · Build 44](https://github.com/eep0x10/iDigiPet/releases/tag/v3.0.0)
 
 [Android 8+ · APK](https://github.com/eep0x10/iDigiPet/releases/download/v3.0.0/idigipet.apk) · [iOS 17+ · IPA](https://github.com/eep0x10/iDigiPet/releases/download/v3.0.0/idigipet.ipa)

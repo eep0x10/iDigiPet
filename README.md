@@ -20,6 +20,41 @@ iDigiPet is an offline virtual pet in pixel art. Your partner gets hungry, tires
 
 > Build 44 adds Android 8+, 218 species, raids and companion widgets. Cross-platform play on physical devices and long-term widget behavior still need verification.
 
+<!-- recent-updates:start -->
+## Last three updates
+
+Development preview. These updates are still in testing. [Stable downloads](https://github.com/eep0x10/iDigiPet/releases/latest) are still on version 3.0.0.
+
+### 3.1.0 · Build 48 · From the field to the table
+
+- In Storage, set aside one piece of farm meat for up to 4 extra joy at the next meal. You can return it to stock. Canceling the gesture or having a full belly keeps it safe. Regular meals stay free.
+- A delayed battle result now leaves Farm residents at their assigned stations and enclosures. The map also rejects placements outside the field.
+- Residents make room for easier selection. Upgrade costs appear above the controls. The inventory shortcut has a larger touch target. On iOS, the arena label stays visible when zooming.
+- On iPhone, the garden panel adapts to the screen to leave room for its controls. On Windows, scrolling through long text is faster.
+- On Windows, the widget remembers its position with care controls expanded. Right and middle clicks no longer activate options. Keyboard and screen reader users can reach habitat actions. Music respects your volume and mute settings even while loading.
+- Open My profile → Settings → What’s new to read the last three updates offline. The notes follow your in-game language.
+
+<details>
+<summary>3.1.0 · Build 47 · Safari, Village and Windows edition</summary>
+
+- Explore 12 regions with 89 different forms. Draw a loop or select a target by name. Alternate pulling and releasing the rope, then confirm the catch to send the new resident to the Farm.
+- Pick one active partner. Reserves use RAM based on their form. Expand capacity through towers, levels and Bits. Up to five free residents can help on solo raids.
+- Sell produce and fill Village orders to improve the rope, expand RAM and earn four eggs. If space runs out, a ready egg waits for you.
+- The Windows edition shares Android gameplay rules and adds its own local save, a corner widget and system tray controls.
+
+</details>
+
+<details>
+<summary>3.1.0 · Build 46 · The Digital World Farm</summary>
+
+- Build enclosures, let residents roam or assign them to five workstations. Water partners irrigate the Meat Field and fire partners work faster at the Chip Forge.
+- Produce meat, ore, cells, chips and crystals even while the game is closed. Start with a solo Tamer shift, upgrade stations and make Village deliveries.
+- Staying awake no longer drains energy. Play, training and battles still cost energy, and sleep restores it.
+
+</details>
+
+<!-- recent-updates:end -->
+
 <a id="egg"></a>
 
 ## The first minute

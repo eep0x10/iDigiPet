@@ -20,6 +20,41 @@ iDigiPet es una mascota virtual en pixel art que puedes cuidar sin conexión. Tu
 
 > La versión 44 incluye soporte para Android 8 o superior, 218 especies, incursiones y widgets del compañero. Falta comprobar el multijugador entre dispositivos físicos y los widgets en uso prolongado.
 
+<!-- recent-updates:start -->
+## Últimas tres actualizaciones
+
+Avance de desarrollo. Estas novedades siguen en pruebas. Las [descargas estables](https://github.com/eep0x10/iDigiPet/releases/latest) siguen en la versión 3.0.0.
+
+### 3.1.0 · Build 48 · Del cultivo al plato
+
+- En el Almacén, aparta una carne de la Granja para ganar hasta 4 puntos de alegría en la próxima comida. Puedes devolverla al almacén. Si cancelas el gesto o tu compañero ya está lleno, la porción se conserva. La comida normal sigue siendo gratis.
+- Los resultados tardíos de combate ya no sacan a los residentes de sus puestos o cercados. El mapa también rechaza posiciones fuera del terreno.
+- Los residentes se separan para facilitar la selección. El coste de las mejoras aparece encima de los botones y el acceso del inventario tiene una zona táctil más grande. En iOS, la leyenda de la arena permanece visible al hacer zoom.
+- En el iPhone, el panel de la plantación se adapta a la pantalla para dejar espacio a los botones. En Windows, los textos largos se desplazan con mayor fluidez.
+- En Windows, el widget recuerda su posición con los controles desplegados. Los botones derecho y central del ratón ya no activan opciones. El teclado y el lector de pantalla permiten usar las acciones del hábitat. La música respeta los ajustes de volumen y silencio incluso al cargar.
+- Abre Mi perfil → Ajustes → Novedades para leer las tres últimas actualizaciones sin conexión. El historial se muestra en el idioma del juego.
+
+<details>
+<summary>3.1.0 · Build 47 · Safari, Aldea y edición para Windows</summary>
+
+- Explora 12 regiones con 89 formas diferentes. Dibuja un lazo o elige por nombre. Alterna entre tirar de la cuerda y soltarla. Confirma la captura para enviar al nuevo residente a la Granja.
+- Elige un compañero activo. Las reservas ocupan RAM según su forma. Amplía la capacidad con torres, niveles y Bits. Hasta cinco residentes libres ayudan en incursiones en solitario.
+- Vende productos y completa encargos de la Aldea para mejorar la cuerda, ampliar la RAM y ganar cuatro huevos. Si falta espacio, el huevo listo te espera.
+- La edición para Windows comparte las reglas de Android e incluye su propia partida local, un widget de esquina y controles en la bandeja del sistema.
+
+</details>
+
+<details>
+<summary>3.1.0 · Build 46 · La Granja del Mundo Digital</summary>
+
+- Crea cercados, deja a los residentes sueltos o asígnalos a cinco puestos. Los compañeros de agua riegan el cultivo de carne y los de fuego trabajan más rápido en la forja de chips.
+- Produce carne, mineral, células, chips y cristales incluso con el juego cerrado. Empieza con un turno del Tamer, mejora los puestos y haz entregas a la Aldea.
+- Estar despierto ya no consume energía. Jugar, entrenar y combatir siguen gastando energía. Dormir la recupera.
+
+</details>
+
+<!-- recent-updates:end -->
+
 <a id="egg"></a>
 
 ## El primer minuto
