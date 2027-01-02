@@ -30,7 +30,7 @@ Prévia do desenvolvimento. Estas novidades ainda estão em teste. Os [downloads
 - No Armazém, separe uma carne da plantação para dar até 4 pontos de alegria na próxima refeição. Dá para devolvê-la ao estoque. Cancelar o gesto ou estar com a barriga cheia preserva a porção. A comida comum continua grátis.
 - A Fazenda mantém os moradores nos respectivos postos e cercados quando chega um resultado atrasado de batalha. O mapa também rejeita posições fora do terreno.
 - Os moradores se afastam para facilitar a seleção. O custo das melhorias aparece acima dos botões. O atalho do inventário ganhou uma área de toque maior. No iOS, a legenda da arena fica visível durante o zoom.
-- O painel da plantação se ajusta à tela no iPhone para dar espaço aos botões. No Windows, rolar textos longos ficou mais rápido.
+- A plantação ajusta os botões ao espaço da tela. No Android e no PC, dá para ver o turno do Tamer sem rolar, mesmo em telas pequenas. No Windows, rolar textos longos ficou mais rápido.
 - No Windows, o widget lembra a posição com os cuidados expandidos. Os botões direito e do meio deixam de ativar opções. O leitor de tela e o teclado dão acesso às ações do habitat. A música respeita o volume e o botão de desligar mesmo enquanto carrega.
 - No treino Código de Memória do PC, os botões ficam apagados enquanto você observa a sequência. O título em inglês de Novidades mantém o apóstrofo e as letras pixeladas nos três sistemas.
 - Em Meu perfil → Ajustes → Novidades, veja as três atualizações mais recentes sem internet. O histórico segue o idioma do jogo.

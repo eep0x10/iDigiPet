@@ -30,7 +30,7 @@ Development preview. These updates are still in testing. [Stable downloads](http
 - In Storage, set aside one piece of farm meat for up to 4 extra joy at the next meal. You can return it to stock. Canceling the gesture or having a full belly keeps it safe. Regular meals stay free.
 - A delayed battle result now leaves Farm residents at their assigned stations and enclosures. The map also rejects placements outside the field.
 - Residents make room for easier selection. Upgrade costs appear above the controls. The inventory shortcut has a larger touch target. On iOS, the arena label stays visible when zooming.
-- On iPhone, the garden panel adapts to the screen to leave room for its controls. On Windows, scrolling through long text is faster.
+- The garden controls now fit the available space. On Android and PC, you can see the Tamer shift without scrolling, even on small screens. On Windows, scrolling through long text is faster.
 - On Windows, the widget remembers its position with care controls expanded. Right and middle clicks no longer activate options. Keyboard and screen reader users can reach habitat actions. Music respects your volume and mute settings even while loading.
 - During memory training on PC, the buttons dim while you watch the sequence. The What’s new heading keeps its apostrophe and pixel lettering on all three platforms.
 - Open My profile → Settings → What’s new to read the last three updates offline. The notes follow your in-game language.

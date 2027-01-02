@@ -30,7 +30,7 @@ Avance de desarrollo. Estas novedades siguen en pruebas. Las [descargas estables
 - En el Almacén, aparta una carne de la Granja para ganar hasta 4 puntos de alegría en la próxima comida. Puedes devolverla al almacén. Si cancelas el gesto o tu compañero ya está lleno, la porción se conserva. La comida normal sigue siendo gratis.
 - Los resultados tardíos de combate ya no sacan a los residentes de sus puestos o cercados. El mapa también rechaza posiciones fuera del terreno.
 - Los residentes se separan para facilitar la selección. El coste de las mejoras aparece encima de los botones y el acceso del inventario tiene una zona táctil más grande. En iOS, la leyenda de la arena permanece visible al hacer zoom.
-- En el iPhone, el panel de la plantación se adapta a la pantalla para dejar espacio a los botones. En Windows, los textos largos se desplazan con mayor fluidez.
+- Los botones de la plantación se adaptan a la pantalla. En Android y PC, el turno del Tamer queda a la vista incluso en pantallas pequeñas. En Windows, los textos largos se desplazan con mayor fluidez.
 - En Windows, el widget recuerda su posición con los controles desplegados. Los botones derecho y central del ratón ya no activan opciones. El teclado y el lector de pantalla permiten usar las acciones del hábitat. La música respeta los ajustes de volumen y silencio incluso al cargar.
 - En el entrenamiento de memoria para PC, los botones se atenúan mientras observas la secuencia. El título en inglés de Novedades conserva el apóstrofo y las letras pixeladas en las tres plataformas.
 - Abre Mi perfil → Ajustes → Novedades para leer las tres últimas actualizaciones sin conexión. El historial se muestra en el idioma del juego.
