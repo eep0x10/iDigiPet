@@ -32,6 +32,7 @@ Avance de desarrollo. Estas novedades siguen en pruebas. Las [descargas estables
 - Los residentes se separan para facilitar la selección. El coste de las mejoras aparece encima de los botones y el acceso del inventario tiene una zona táctil más grande. En iOS, la leyenda de la arena permanece visible al hacer zoom.
 - En el iPhone, el panel de la plantación se adapta a la pantalla para dejar espacio a los botones. En Windows, los textos largos se desplazan con mayor fluidez.
 - En Windows, el widget recuerda su posición con los controles desplegados. Los botones derecho y central del ratón ya no activan opciones. El teclado y el lector de pantalla permiten usar las acciones del hábitat. La música respeta los ajustes de volumen y silencio incluso al cargar.
+- En el entrenamiento de memoria para PC, los botones se atenúan mientras observas la secuencia. El título en inglés de Novedades conserva el apóstrofo y las letras pixeladas en las tres plataformas.
 - Abre Mi perfil → Ajustes → Novedades para leer las tres últimas actualizaciones sin conexión. El historial se muestra en el idioma del juego.
 
 <details>

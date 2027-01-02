@@ -32,6 +32,7 @@ Prévia do desenvolvimento. Estas novidades ainda estão em teste. Os [downloads
 - Os moradores se afastam para facilitar a seleção. O custo das melhorias aparece acima dos botões. O atalho do inventário ganhou uma área de toque maior. No iOS, a legenda da arena fica visível durante o zoom.
 - O painel da plantação se ajusta à tela no iPhone para dar espaço aos botões. No Windows, rolar textos longos ficou mais rápido.
 - No Windows, o widget lembra a posição com os cuidados expandidos. Os botões direito e do meio deixam de ativar opções. O leitor de tela e o teclado dão acesso às ações do habitat. A música respeita o volume e o botão de desligar mesmo enquanto carrega.
+- No treino Código de Memória do PC, os botões ficam apagados enquanto você observa a sequência. O título em inglês de Novidades mantém o apóstrofo e as letras pixeladas nos três sistemas.
 - Em Meu perfil → Ajustes → Novidades, veja as três atualizações mais recentes sem internet. O histórico segue o idioma do jogo.
 
 <details>
